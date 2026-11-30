@@ -1,0 +1,26 @@
+{
+  "name": "libredevops-packages_microsoft_com",
+  "version": "1.0.0",
+  "author": "Craig Thacker",
+  "summary": "Microsoft's signed packages.microsoft.com repository and keys, shared by the modules that install Microsoft's Linux agents",
+  "license": "MIT",
+  "source": "https://github.com/libre-devops/puppet-packages-microsoft-com",
+  "project_page": "https://github.com/libre-devops/puppet-packages-microsoft-com",
+  "issues_url": "https://github.com/libre-devops/puppet-packages-microsoft-com/issues",
+  "dependencies": [],
+  "operatingsystem_support": [
+    {"operatingsystem": "RedHat", "operatingsystemrelease": ["8", "9", "10"]},
+    {"operatingsystem": "AlmaLinux", "operatingsystemrelease": ["8", "9", "10"]},
+    {"operatingsystem": "Rocky", "operatingsystemrelease": ["8", "9", "10"]},
+    {"operatingsystem": "OracleLinux", "operatingsystemrelease": ["8", "9", "10"]},
+    {"operatingsystem": "Amazon", "operatingsystemrelease": ["2023"]},
+    {"operatingsystem": "Debian", "operatingsystemrelease": ["11", "12", "13"]},
+    {"operatingsystem": "Ubuntu", "operatingsystemrelease": ["22.04", "24.04", "26.04"]},
+    {"operatingsystem": "SLES", "operatingsystemrelease": ["15"]}
+  ],
+  "requirements": [
+    {"name": "openvox", "version_requirement": ">= 8.19.0 < 10.0.0"},
+    {"name": "puppet", "version_requirement": ">= 8.0.0 < 10.0.0"}
+  ],
+  "tags": ["microsoft", "repository", "packages", "yum", "apt", "zypper", "azure", "defender"]
+}

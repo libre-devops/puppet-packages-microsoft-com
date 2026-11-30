@@ -1,0 +1,5 @@
+<%- | String $source, String $suite | -%>
+# Managed by Puppet (libredevops-packages_microsoft_com).
+# The same line as Microsoft's own list file, so another tool or a manual setup updates this file
+# instead of adding a second source with a conflicting key.
+deb [arch=amd64,arm64,armhf signed-by=/usr/share/keyrings/microsoft-prod.gpg] <%= $source %> <%= $suite %> main

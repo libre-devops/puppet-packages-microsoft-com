@@ -1,0 +1,6 @@
+---
+blank_issues_enabled: false
+contact_links:
+  - name: Linux package repository for Microsoft software
+    url: https://learn.microsoft.com/en-us/linux/packages
+    about: Questions about packages.microsoft.com itself, rather than this module.
